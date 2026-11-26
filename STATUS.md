@@ -11,10 +11,16 @@ Letzte Aktualisierung: 2026-11-26.
 - Noch keine bestätigte Registrierung, Bewerbung, Zusage, Lieferung, Bewertung oder erhaltene Sachleistung im Projekt dokumentiert.
 - Keine Gratis-Radar-Automation eingerichtet. Keine Kosten ausgelöst. Keine privaten Daten im Repo.
 
+## Rechercherunde 1 (26.11.2026)
+- [Produkttests](METHODEN-01-PRODUKTTESTS.md): 9 Anbieter, 5 Einzelaktions-/Beobachtungseinträge. GOTOOLS wartet auf nächste Aktion; ForMe Braun IPL Frist heute, Formular nicht verifiziert; Jacobs bis 04.12. mit hohem Aufwand für kleinen Nutzen; Hisense abgelaufen, Remington wegen Geldvergütung nicht passend. Keine aktuelle KI-Brillen-/Laptop-Aktion bestätigt.
+- [Gutscheine/Digital](METHODEN-02-GUTSCHEINE-DIGITAL.md): REWE-Gutscheinsystem geprüft, konkrete aktuelle Produkte offen; GitHub Education/Azure nur bei Berechtigung.
+- [Sachleistungen Berlin](METHODEN-03-SACHLEISTUNGEN-BERLIN.md): Bibliothek der Dinge, Computertruhe, BSR, fLotte, Foodsharing, Kleinanzeigen (keine Live-Inserate geprüft).
+- Keine Anmeldungen, Bewerbungen, Buchungen oder Kosten ausgelöst. Keine Gewinnspielchance geschätzt.
+
 ## Nächste Schritte
-1. Andere hochwertige Technik-Produkttestprogramme recherchieren und aktuell offene Aktionen anhand offizieller Bedingungen verifizieren.
-2. Die Plattformliste QUELLEN.md auf Aktualität, echte 0-€-Teilnahme, dauerhafte Überlassung und Zeitaufwand prüfen; beste drei konkreten Aktionen liefern.
-3. Parallel Gutscheine, KI-/Softwareguthaben und andere neue Sachleistungsquellen prüfen; nicht ausschließlich Gewinnspiele suchen.
+1. Offene hochwertige Techniktests bei weiteren Herstellern/Hardwareforen recherchieren, insbesondere ohne Rechnungsrisiko.
+2. Konkrete aktuell offene hochwertige Gewinnspiele, Hersteller-Gratisaktionen, kostenlose Gutscheine und außergewöhnliche Sachleistungsprogramme mit offiziellen Teilnahmebedingungen prüfen.
+3. Weitere Bildungs-/KI-Guthaben, Sachförderungen, kostenlose Veranstaltungstickets und Zugänge recherchieren; Berechtigung und Nutzungszweck prüfen.
 4. MediaMarkt vor und am erwarteten Start erneut prüfen, bei offenem Bewerbungsfenster Bedingungen und konkrete Produkte dokumentieren.
 5. Optional nach Zustimmung eine separate regelmäßige Überwachung mit deduplizierten Ergebnissen und Fristen anlegen.
 6. Die bestätigten Präferenzen aus AGENTS.md anwenden; keine erneute Abfrage der fünf geklärten Punkte.
@@ -31,3 +37,4 @@ Nur nicht-private Statusangaben speichern. Neue Einträge bei realen Aktionen er
 - 2026-11-26: Repository als zentrale Arbeitsablage angelegt; README, Arbeitsregeln, Quellenregister, MediaMarkt-Analyse und Status dokumentiert.
 - 2026-11-26: Als Standard hochwertigere Technik und digitale Vorteile priorisiert; Leihprodukte und Gewinnspiele als nachrangige, klar gekennzeichnete Optionen. Bewertungsgewichtung als vorläufiger Vorschlag.
 - 2026-11-26: Fünf Nutzerentscheidungen bestätigt und in README.md sowie AGENTS.md als verbindliche Vorgaben übernommen. Keine Überwachung eingerichtet.
+- 2026-11-26: Drei Recherchedateien angelegt, Quellenregister und nächste Schritte aktualisiert. Keine Automation eingerichtet.
