@@ -23,7 +23,8 @@ Stand 2026-11-26. Diese Liste übernimmt die bisher im Chat genannten Quellen. A
 - Kostenlose KI-Abos, Bildungs- und Entwicklerprogramme, Softwarelizenzen, Cloud-Guthaben (kein automatisches kostenpflichtiges Upgrade; Ausbildungseignung prüfen).
 - Sachleistungs- und Bildungsförderungen, kostenlose Werkzeuge und Lernmittel; Erstattungsmodelle mit Vorkasse grundsätzlich aussortieren.
 - Kostenlose Tickets, Reisen, Kleidung, Lebensmittel, Technik und Gutscheine ohne Kaufpflicht. Nebenkosten bei Reisen etc. beachten.
-- Gewinnspiele ausschließlich als Zusatz; keine garantierten Gewinne.
+- Gewinnspiele ausschließlich als Zusatz und nur mit hochwertigen Gewinnen; keine garantierten Gewinne. Keine feste Euro-Grenze erfinden.
+- Alle nützlichen Kategorien unabhängig vom Mindestwert berücksichtigen. Hochwertige kostenlose Leihprodukte gesondert prüfen; Rückgabe, Nebenkosten und Haftung dokumentieren. Höherer Aufwand ist akzeptabel, sofern der tatsächliche Mehrwert ihn rechtfertigt.
 
 ## Standard für einzelne Angebote
 ID | Anbieter | Produkt/Vorteil | Wert + Quelle | Kosten | Rückgabe/Behalten | Aufwand | Frist | Teilnahme | Auswahlchance | Risiken | KI-Unterstützung | offizieller Link | geprüft am | Status.
