@@ -26,6 +26,7 @@ Regelmäßig nützliche kostenlose Sachleistungen, Technik, Gutscheine und digit
 - Gewinnspiele nur mit hochwertigen Gewinnen; kein numerischer Mindestwert dafür festgelegt.
 
 ## Prioritäten
+Aktive hochwertige Tests mit dauerhaftem Behalten zuerst; danach hochwertige Gutscheine und andere dauerhafte Vorteile; Leihe und kleinere Angebote nachrangig. Innerhalb der Gruppen nach realem Nutzen, Risiken und Frist sortieren.
 1. Hochwertige Technik-Produkttests (insbesondere KI-Brillen, Computer, Monitore, Smartphones), möglichst mit dauerhafter kostenloser Überlassung.
 2. Kostenlose nützliche Gutscheine, Software-/KI-Lizenzen und Guthaben.
 3. Verschenkte Gegenstände, Gratisprodukte und Sachleistungen aller nützlichen Kategorien; Gewinnspiele ausschließlich mit hochwertigen Gewinnen und sinnvoller Aufwand-Nutzen-Relation. Prioritäten dienen der Sortierung, nicht dem Ausschluss kleiner Vorteile.
