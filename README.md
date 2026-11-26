@@ -35,5 +35,8 @@ Regelmäßig nützliche kostenlose Sachleistungen, Technik, Gutscheine und digit
 - QUELLEN.md – bisherige Plattformliste und Methoden
 - MEDIAMARKT.md – geprüfte allgemeine Bedingungen, Anleitung, Bewerbung
 - STATUS.md – Stand, nächste Schritte, Verlauf
+- [METHODEN-01-PRODUKTTESTS.md](METHODEN-01-PRODUKTTESTS.md) – Anbieter, Bewerbungsfristen, Testpflichten und Ausschlüsse
+- [METHODEN-02-GUTSCHEINE-DIGITAL.md](METHODEN-02-GUTSCHEINE-DIGITAL.md) – Produktgutscheine und Entwicklerguthaben
+- [METHODEN-03-SACHLEISTUNGEN-BERLIN.md](METHODEN-03-SACHLEISTUNGEN-BERLIN.md) – Leihe, Spenden und Verschenkangebote
 
 Dieses Repository ist öffentlich. Keine Namen, Adressen, Telefonnummern, Zugangsdaten, Kontonummern, individuellen Sozialleistungsdaten oder privaten Bewerbungsunterlagen speichern.
