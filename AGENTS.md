@@ -13,6 +13,11 @@
 - Nach jedem wesentlichen Arbeitsschritt STATUS.md und die einschlägigen Quellen aktualisieren; Datum, Entscheidung, Grund und nächsten Schritt dokumentieren. Keine Anmeldung, Bestellung, Bewerbung oder Veröffentlichung ohne ausdrückliche Freigabe.
 - Keine automatische Überwachung als aktiv bezeichnen, solange sie nicht tatsächlich eingerichtet wurde.
 
+## Recherche-Reihenfolge (bestätigt am 26.11.2026)
+- Zuerst hochwertige kostenlose Produkttests mit dauerhaftem Behalten, anschließend hochwertige Gutscheine und vergleichbare dauerhafte Sachvorteile. Danach Leihe und kleine Vorteile. Aktive Bewerbungen vor Wartelisten; Fristen beachten.
+- Nach realistischem tatsächlichem Mehrwert sortieren, nicht nur UVP. Kaufpflicht, Vorkasse, fehlendes Zubehör und mögliche Rechnungs-/Haftungsrisiken gesondert prüfen; bei hohem Finanzrisiko nur als bedingte Option ausweisen, nicht zur Teilnahme drängen. Keine Erfolgsquoten ohne Daten.
+- Pro Runde zuerst bis zu drei konkrete geprüfte Angebote samt Direktbewerbung und Bedingungen. Kein Mindestwert für spätere Runden.
+
 ## Bewertungsmodell (Vorschlag, keine gemessenen Wahrscheinlichkeiten)
 Erst harte Kriterien prüfen. Status: geeignet / bedingt geeignet / ausgeschlossen / ungeprüft.
 Dann je 0–5 Punkte für tatsächlichen Nutzwert (35 %), finanzielle Sicherheit (25 %), geringer Zeitaufwand (20 %), KI-Unterstützung (10 %), Wiederholbarkeit (10 %). Bei fehlenden Daten kein scheinpräzises Gesamtergebnis; offen markieren. Auswahlchance separat: garantiert / begrenzt / unbekannt. Preis nicht mit tatsächlichem Ersparniswert gleichsetzen.
