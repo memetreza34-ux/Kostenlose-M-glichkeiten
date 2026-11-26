@@ -35,3 +35,5 @@ Die Detaildateien enthalten aktuelle Prüfstände und offizielle URLs; ältere T
 ## Standard für einzelne Angebote
 ID | Anbieter | Produkt/Vorteil | Wert + Quelle | Kosten | Rückgabe/Behalten | Aufwand | Frist | Teilnahme | Auswahlchance | Risiken | KI-Unterstützung | offizieller Link | geprüft am | Status.
 Statuswerte: ungeprüft, offen, wartet auf Start, Bewerbung vorbereitet, beworben, ausgewählt, abgelehnt, Test läuft, Bewertung abgegeben, erhalten/behalten, zurückgegeben, abgelaufen, ausgeschlossen. Persönliche Details nur privat.
+
+- [Alltagstechnik und hochwertige Gewinne](METHODEN-04-ALLTAGSTECHNIK-GEWINNE.md): Ultenic, MiniFlacons, Testsieger.de, XMG (ungeklärtes Formular), O2 (Leihe).
