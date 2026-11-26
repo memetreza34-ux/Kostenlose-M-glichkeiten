@@ -18,6 +18,12 @@ Stand 2026-11-26. Diese Liste übernimmt die bisher im Chat genannten Quellen. A
 | [Gewinnspielchecker](https://gewinnspielchecker.de/gewinnspiele-ohne-anmeldung/) | Gewinnspiele | Variabel | Ungeprüft; Originalbedingungen prüfen |
 | Microsoft Rewards | Punkte | Niedrige Priorität | Nicht als automatisierte Sammelmethode einsetzen; Programmbedingungen vor Nutzung prüfen |
 
+## Geprüfte Erweiterungen (26.11.2026)
+- [Produkttests: 9 Anbieter und 5 Einzelaktions-/Beobachtungseinträge](METHODEN-01-PRODUKTTESTS.md)
+- [Gutscheine und digitale Vorteile: REWE, GitHub Education, Azure](METHODEN-02-GUTSCHEINE-DIGITAL.md)
+- [Berliner Sachleistungen und Leihe: 6 Quellen](METHODEN-03-SACHLEISTUNGEN-BERLIN.md)
+Die Detaildateien enthalten aktuelle Prüfstände und offizielle URLs; ältere Tabellenangaben sind als historischer Ausgangspunkt zu lesen. Kein Anbieter gilt pauschal als kostenlos.
+
 ## Weitere Suchfelder
 - Hersteller-Direkttests, Testcommunitys und offizielle Markenaktionen.
 - Kostenlose KI-Abos, Bildungs- und Entwicklerprogramme, Softwarelizenzen, Cloud-Guthaben (kein automatisches kostenpflichtiges Upgrade; Ausbildungseignung prüfen).
