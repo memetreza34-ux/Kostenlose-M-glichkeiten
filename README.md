@@ -16,12 +16,19 @@ Regelmäßig nützliche kostenlose Sachleistungen, Technik, Gutscheine und digit
 - Keine Spiele, keine zeitaufwendigen Umfragen. Kurze Teilnahmefragen nur als Option, wenn KI Recherche oder Formulierung zulässig unterstützt.
 - Kein Bargeld als Ziel; Gutscheine und Sachleistungen bevorzugen. Keine pauschale Behauptung, dass diese sozialrechtlich anrechnungsfrei seien. Bei Vergütung oder wertvollen Zuwendungen mögliche Anzeige-/Anrechnungspflichten individuell klären.
 - Keine Mehrfachkonten, falschen Angaben, erfundenen Bewertungen, verbotenen Bots oder Umgehung von Regeln.
-- Tatsächlicher Nutzwert statt Werbemüll. Behalten statt bloß leihen bevorzugen.
+- Tatsächlicher Nutzwert statt Werbemüll. Dauerhaftes Behalten bevorzugen; hochwertige kostenlose Leihprodukte sind ausdrücklich erwünscht, sofern Rückgabe, Kosten und Haftungsrisiken transparent sind.
+
+## Bestätigte Nutzerentscheidungen (26.11.2026)
+- Alle Kategorien mit tatsächlichem Mehrwert sind erwünscht, nicht nur Technik.
+- Kein festes Zeitlimit: Aufwand darf höher sein, wenn der Nutzen ihn rechtfertigt.
+- Kein Mindestwert in Euro; auch kleine echte Vorteile berücksichtigen.
+- Hochwertige kostenlose Leihprodukte sind willkommen.
+- Gewinnspiele nur mit hochwertigen Gewinnen; kein numerischer Mindestwert dafür festgelegt.
 
 ## Prioritäten
 1. Hochwertige Technik-Produkttests (insbesondere KI-Brillen, Computer, Monitore, Smartphones), möglichst mit dauerhafter kostenloser Überlassung.
 2. Kostenlose nützliche Gutscheine, Software-/KI-Lizenzen und Guthaben.
-3. Verschenkte Gegenstände, Gratisprodukte, Sachleistungen und kostenlose Gewinnspiele mit sinnvoller Chance/Aufwand-Relation.
+3. Verschenkte Gegenstände, Gratisprodukte und Sachleistungen aller nützlichen Kategorien; Gewinnspiele ausschließlich mit hochwertigen Gewinnen und sinnvoller Aufwand-Nutzen-Relation. Prioritäten dienen der Sortierung, nicht dem Ausschluss kleiner Vorteile.
 
 ## Dateien
 - AGENTS.md – Arbeitsregeln, Bewertungsmodell, offene Entscheidungen
