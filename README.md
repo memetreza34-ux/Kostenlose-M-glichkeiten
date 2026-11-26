@@ -41,3 +41,5 @@ Aktive hochwertige Tests mit dauerhaftem Behalten zuerst; danach hochwertige Gut
 - [METHODEN-03-SACHLEISTUNGEN-BERLIN.md](METHODEN-03-SACHLEISTUNGEN-BERLIN.md) – Leihe, Spenden und Verschenkangebote
 
 Dieses Repository ist öffentlich. Keine Namen, Adressen, Telefonnummern, Zugangsdaten, Kontonummern, individuellen Sozialleistungsdaten oder privaten Bewerbungsunterlagen speichern.
+
+Weitere Recherche: [Alltagstechnik und hochwertige Gewinne](METHODEN-04-ALLTAGSTECHNIK-GEWINNE.md). Persönlicher Nutzwert vor bloßem Warenwert; faceless Projekte benötigen nicht automatisch Aufnahmegeräte.
