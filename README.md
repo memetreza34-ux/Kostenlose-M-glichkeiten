@@ -1,0 +1,32 @@
+# Kostenlose Möglichkeiten – Gratis-Radar
+
+Stand: 2026-11-26 | Region: Deutschland, lokale Angebote insbesondere Berlin.
+
+## Ziel
+Regelmäßig nützliche kostenlose Sachleistungen, Technik, Gutscheine und digitale Guthaben finden. Keine gewöhnlichen Verdienstplattformen. Kein Budget für neue Abos oder Vorleistungen. KI soll Recherche, Sortierung, Bewerbungsentwürfe und Dokumentation vereinfachen.
+
+## Einstieg für jede neue ChatGPT-Sitzung
+1. Dieses README, [AGENTS.md](AGENTS.md), [Quellen und Methoden](QUELLEN.md), [Status](STATUS.md) sowie [MediaMarkt-Testpiloten](MEDIAMARKT.md) lesen.
+2. Bestehende Entscheidungen berücksichtigen; bekannte Fragen nicht wiederholen. Nur tatsächlich fehlende, entscheidende Angaben erfragen.
+3. Aktuelle Angebote mit offiziellen Bedingungen, Fristen und direkten Links prüfen. Alte Informationen nicht als aktuelle ausgeben.
+4. Neue Ergebnisse, Entscheidungen, Quellen und Statusänderungen im Repository dokumentieren. Keine Bewerbungen oder kostenpflichtigen Aktionen ohne Zustimmung auslösen.
+
+## Harte Kriterien
+- 0 € Eigenkosten, keine Vorkasse, keine Kaufpflicht, keine kostenpflichtigen Abos; auch Versand, Rücksendung und Kaution prüfen.
+- Keine Spiele, keine zeitaufwendigen Umfragen. Kurze Teilnahmefragen nur als Option, wenn KI Recherche oder Formulierung zulässig unterstützt.
+- Kein Bargeld als Ziel; Gutscheine und Sachleistungen bevorzugen. Keine pauschale Behauptung, dass diese sozialrechtlich anrechnungsfrei seien. Bei Vergütung oder wertvollen Zuwendungen mögliche Anzeige-/Anrechnungspflichten individuell klären.
+- Keine Mehrfachkonten, falschen Angaben, erfundenen Bewertungen, verbotenen Bots oder Umgehung von Regeln.
+- Tatsächlicher Nutzwert statt Werbemüll. Behalten statt bloß leihen bevorzugen.
+
+## Prioritäten
+1. Hochwertige Technik-Produkttests (insbesondere KI-Brillen, Computer, Monitore, Smartphones), möglichst mit dauerhafter kostenloser Überlassung.
+2. Kostenlose nützliche Gutscheine, Software-/KI-Lizenzen und Guthaben.
+3. Verschenkte Gegenstände, Gratisprodukte, Sachleistungen und kostenlose Gewinnspiele mit sinnvoller Chance/Aufwand-Relation.
+
+## Dateien
+- AGENTS.md – Arbeitsregeln, Bewertungsmodell, offene Entscheidungen
+- QUELLEN.md – bisherige Plattformliste und Methoden
+- MEDIAMARKT.md – geprüfte allgemeine Bedingungen, Anleitung, Bewerbung
+- STATUS.md – Stand, nächste Schritte, Verlauf
+
+Dieses Repository ist öffentlich. Keine Namen, Adressen, Telefonnummern, Zugangsdaten, Kontonummern, individuellen Sozialleistungsdaten oder privaten Bewerbungsunterlagen speichern.
