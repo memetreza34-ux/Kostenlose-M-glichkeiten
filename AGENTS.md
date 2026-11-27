@@ -36,3 +36,6 @@ Diese fünf Fragen sind geklärt und nicht erneut zu stellen, sofern der Nutzer 
 
 ## Noch offen (nicht blockierend)
 - Regelmäßige Überwachung: noch nicht eingerichtet oder beauftragt. Bei Zustimmung separate Automation verwenden.
+
+## Temporärer Recherchefokus (27.11.2026)
+Staubsauger/Saugroboter und reine Leihgeräte vorerst zurückstellen. Neue Recherche auf vielseitige Einkaufsgutscheine und tatsächlich nützliche, dauerhaft kostenlos zu behaltende Produkte konzentrieren. Ultenic-Supportantwort bleibt ausstehend; nicht erneut als offene Aktion empfehlen.
