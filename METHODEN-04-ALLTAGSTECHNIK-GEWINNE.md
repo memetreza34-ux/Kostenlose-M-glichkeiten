@@ -25,3 +25,5 @@ Kostenloser Hin-/Rückversand, bis vier Wochen Leihe, vorhandener O2-Vertrag/Pre
 
 ## Ausschlüsse
 Elgato-Mikrofon geringere persönliche Relevanz. REALSTIL Gewinnspiel erfordert bezahlte Bestellung ab 150 EUR: https://realstil.de/pages/gewinnspiel. Kauf-/Cashback-Aktionen ausschließen. Keine aktuell offene Laptop-/Smartphone-Produkttestaktion mit garantiertem Behalten verifiziert.
+
+Aktualisierung 27.11.2026: [Ultenic-Detailprüfung und Teilnahmeablauf](ULTENIC.md). Nutzer möchte teilnehmen; Einzelaktion in App noch nicht bestätigt.
