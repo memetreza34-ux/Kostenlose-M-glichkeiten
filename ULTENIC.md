@@ -24,3 +24,7 @@ An tatsächliche Fragen und Modell anpassen. Kein erfundener Haushalt, keine erf
 
 ## Praxistest 27.11.2026
 Nutzer ist angemeldet (iOS-App V4.1.1). In Entdecken und Profil ist kein Produkt-Testzentrum sichtbar; Rezeptur-Center führt nur zu Kochrezepten. Offizielle Webseite https://ultenic.de/pages/product-trial beschreibt weiterhin Entdecken > Produkt-Testzentrum. Kein aktuelles Bewerbungsfenster bestätigt; Grund unbekannt. Supportadresse laut https://ultenic.de/pages/kontaktiere-uns : support@ultenic.com. Nächster Schritt: Support nach Verfügbarkeit in Deutschland und direktem Bewerbungsweg fragen. Noch keine Bewerbung oder Supportanfrage abgesendet. Keine persönlichen Daten oder Screenshots speichern.
+
+
+## Fortschritt 27.11.2026
+Nutzer bestätigt, dass die vorbereitete Supportnachricht abgeschickt wurde. Antwort ausstehend; keine Produkttestbewerbung bestätigt.
