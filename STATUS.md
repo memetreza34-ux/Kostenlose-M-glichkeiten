@@ -44,3 +44,4 @@ Nur nicht-private Statusangaben speichern. Neue Einträge bei realen Aktionen er
 - 2026-11-27: Ultenic-App V4.1.1: Konto angemeldet, Testzentrum weder in Entdecken noch Profil sichtbar. Status blockiert, keine Bewerbung; Supportanfrage vorgeschlagen, noch nicht gesendet. Details in ULTENIC.md.
 
 - 2026-11-27: Ultenic-Supportanfrage laut Nutzer gesendet; Antwort ausstehend. Parallel Einhell PT-006 erneut als offen bis 29.11. bestätigt. Amazon Essentials und Netto-Gewinnaktionen in METHODEN-04-ALLTAGSTECHNIK-GEWINNE.md ergänzt. Keine neue Teilnahme ausgelöst.
+- 2026-11-27: Nutzer stellt Staubsauger und Leihangebote vorerst zurück, Fokus Einkaufsgutscheine und hochwertige dauerhaft nutzbare Produkte. GW-007 REWE, GW-008 Ferrero und GW-009 MediaMarkt Tarifwelt dokumentiert, letzteres nur bedingt verifiziert. ReviewClub für dauerhafte Gratis-Elektronik ausgeschlossen. Keine Teilnahme ausgelöst.
