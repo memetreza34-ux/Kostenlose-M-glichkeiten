@@ -43,3 +43,5 @@ Aktive hochwertige Tests mit dauerhaftem Behalten zuerst; danach hochwertige Gut
 Dieses Repository ist öffentlich. Keine Namen, Adressen, Telefonnummern, Zugangsdaten, Kontonummern, individuellen Sozialleistungsdaten oder privaten Bewerbungsunterlagen speichern.
 
 Weitere Recherche: [Alltagstechnik und hochwertige Gewinne](METHODEN-04-ALLTAGSTECHNIK-GEWINNE.md). Persönlicher Nutzwert vor bloßem Warenwert; faceless Projekte benötigen nicht automatisch Aufnahmegeräte.
+
+- [ULTENIC.md](ULTENIC.md) – geprüfte Bedingungen und konkrete Teilnahme (in Vorbereitung).
