@@ -21,3 +21,6 @@ Status: Nutzer möchte Teilnahme ausprobieren. Noch keine bestätigte App-Instal
 ## Neutrales Bewerbungsmuster
 Ich interessiere mich für praktische Haushaltstechnik und würde das Gerät gerne unter normalen Alltagsbedingungen testen. Dabei möchte ich insbesondere die Reinigungsleistung, Bedienung, Lautstärke, Akkulaufzeit sowie Reinigung und Wartung des Geräts beurteilen. Ich kann meine tatsächlichen Erfahrungen nachvollziehbar dokumentieren und eine ehrliche Bewertung mit Stärken und Schwächen abgeben.
 An tatsächliche Fragen und Modell anpassen. Kein erfundener Haushalt, keine erfundenen Testgeräte oder Erfahrungen.
+
+## Praxistest 27.11.2026
+Nutzer ist angemeldet (iOS-App V4.1.1). In Entdecken und Profil ist kein Produkt-Testzentrum sichtbar; Rezeptur-Center führt nur zu Kochrezepten. Offizielle Webseite https://ultenic.de/pages/product-trial beschreibt weiterhin Entdecken > Produkt-Testzentrum. Kein aktuelles Bewerbungsfenster bestätigt; Grund unbekannt. Supportadresse laut https://ultenic.de/pages/kontaktiere-uns : support@ultenic.com. Nächster Schritt: Support nach Verfügbarkeit in Deutschland und direktem Bewerbungsweg fragen. Noch keine Bewerbung oder Supportanfrage abgesendet. Keine persönlichen Daten oder Screenshots speichern.
