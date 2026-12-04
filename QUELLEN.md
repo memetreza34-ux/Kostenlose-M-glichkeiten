@@ -37,3 +37,5 @@ ID | Anbieter | Produkt/Vorteil | Wert + Quelle | Kosten | Rückgabe/Behalten | 
 Statuswerte: ungeprüft, offen, wartet auf Start, Bewerbung vorbereitet, beworben, ausgewählt, abgelehnt, Test läuft, Bewertung abgegeben, erhalten/behalten, zurückgegeben, abgelaufen, ausgeschlossen. Persönliche Details nur privat.
 
 - [Alltagstechnik und hochwertige Gewinne](METHODEN-04-ALLTAGSTECHNIK-GEWINNE.md): Ultenic, MiniFlacons, Testsieger.de, XMG (ungeklärtes Formular), O2 (Leihe).
+
+- [Recherche 04.12.2026](RECHERCHE-2026-12-04.md): Conrad-Stiftung, Wo-Mo-Fonds, Memory PC und weitere geprüfte Kandidaten.
