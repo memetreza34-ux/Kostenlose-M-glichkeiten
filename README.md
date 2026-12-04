@@ -45,3 +45,4 @@ Dieses Repository ist öffentlich. Keine Namen, Adressen, Telefonnummern, Zugang
 Weitere Recherche: [Alltagstechnik und hochwertige Gewinne](METHODEN-04-ALLTAGSTECHNIK-GEWINNE.md). Persönlicher Nutzwert vor bloßem Warenwert; faceless Projekte benötigen nicht automatisch Aufnahmegeräte.
 
 - [ULTENIC.md](ULTENIC.md) – geprüfte Bedingungen und konkrete Teilnahme (in Vorbereitung).
+- [Recherche 04.12.2026](RECHERCHE-2026-12-04.md) – Azubi-Förderung und neue Technikaktionen.
