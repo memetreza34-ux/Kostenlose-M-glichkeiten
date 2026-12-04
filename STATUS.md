@@ -1,6 +1,6 @@
 # Projektstatus und Übergabe
 
-Letzte Aktualisierung: 2026-11-26.
+Letzte Aktualisierung: 2026-12-04.
 
 ## Aktueller Stand
 - Projektziel und grundlegende Filter festgelegt; Quellenliste aus vorherigem Chat übernommen.
@@ -47,3 +47,4 @@ Nur nicht-private Statusangaben speichern. Neue Einträge bei realen Aktionen er
 - 2026-11-27: Nutzer stellt Staubsauger und Leihangebote vorerst zurück, Fokus Einkaufsgutscheine und hochwertige dauerhaft nutzbare Produkte. GW-007 REWE, GW-008 Ferrero und GW-009 MediaMarkt Tarifwelt dokumentiert, letzteres nur bedingt verifiziert. ReviewClub für dauerhafte Gratis-Elektronik ausgeschlossen. Keine Teilnahme ausgelöst.
 - 2026-11-27: Neue konkrete Produkttests PT-010 Philips Kaffeevollautomat, PT-011 Meaco Luftentfeuchter, PT-012 ENDORFY Tastatur dokumentiert. ALTERNATE untersagt generative KI für Rezensionen ausdrücklich; COMPUTER BILD verlangt Fotos von sich beim Testen, Behalten in Einleitung bestätigt, Textfehler vor Annahme klären. Keine Bewerbung ausgelöst.
 - 2026-11-27: Nutzer lehnt Meaco Luftentfeuchter und ENDORFY Tastatur für aktuelle Auswahl ab. Philips Bewerbung in Vorbereitung, Absenden nicht bestätigt. Baseus Beta-Testprogramm mit ausdrücklichem Behalten, Anker JML und LEICKE als bedingte Kandidaten und Osprey Wintersporttest dokumentiert. Keine neue Teilnahme; konkrete Gratisaktion bei Technikherstellern weiterhin prüfen.
+- 2026-12-04: [Neue Recherche](RECHERCHE-2026-12-04.md): Conrad-Stiftung wieder ab 01.01.2027; Wo-Mo-Zuschuss 2026 weiterhin bedingt beantragbar, keine Neukäufe; Memory PC Gewinnspiel mit Hauptgewinn Gaming-PC 21.–27.12. Weitere Tests wegen geringer Passung oder Risiken nachrangig. Keine Teilnahme oder Kosten ausgelöst.
