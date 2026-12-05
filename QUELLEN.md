@@ -39,3 +39,5 @@ Statuswerte: ungeprüft, offen, wartet auf Start, Bewerbung vorbereitet, beworbe
 - [Alltagstechnik und hochwertige Gewinne](METHODEN-04-ALLTAGSTECHNIK-GEWINNE.md): Ultenic, MiniFlacons, Testsieger.de, XMG (ungeklärtes Formular), O2 (Leihe).
 
 - [Recherche 04.12.2026](RECHERCHE-2026-12-04.md): Conrad-Stiftung, Wo-Mo-Fonds, Memory PC und weitere geprüfte Kandidaten.
+
+- 2026-12-05: [KI-Angebote](RECHERCHE-2026-12-05-KI.md) – GitHub Copilot Student, Pollo AI, Vidu Creator, geprüfte Einschränkungen anderer Premiumangebote. Keine Anmeldung/Kosten.
