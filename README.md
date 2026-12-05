@@ -46,3 +46,5 @@ Weitere Recherche: [Alltagstechnik und hochwertige Gewinne](METHODEN-04-ALLTAGST
 
 - [ULTENIC.md](ULTENIC.md) – geprüfte Bedingungen und konkrete Teilnahme (in Vorbereitung).
 - [Recherche 04.12.2026](RECHERCHE-2026-12-04.md) – Azubi-Förderung und neue Technikaktionen.
+
+- 2026-12-05: [KI-Angebote](RECHERCHE-2026-12-05-KI.md) – GitHub Copilot Student, Pollo AI, Vidu Creator, geprüfte Einschränkungen anderer Premiumangebote. Keine Anmeldung/Kosten.
